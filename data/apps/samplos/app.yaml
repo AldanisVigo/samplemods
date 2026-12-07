@@ -1,15 +1,33 @@
-name: SamplOS
+name: SamplOS Beta
 description: >-
-  A standalone sampling, sequencing, arranging, and mixing environment for the
-  Akai MPC Sample. It boots from microSD and runs in RAM.
+  SamplOS is an advanced standalone music production environment designed
+  exclusively for the Akai MPC Sample, transforming your hardware into a
+  powerful, portable music production workstation.
+
+  Featuring advanced sampling, sequencing, multitrack audio recording,
+  full song arrangement, piano roll editing, mixing, real-time effects,
+  parameter automation, AI-powered sample generation, and stem separation,
+  SamplOS expands the creative possibilities of the MPC Sample far beyond
+  its original workflow.
+
+  SamplOS boots directly from a microSD card and runs entirely in RAM,
+  without permanently replacing the factory firmware. No computer is
+  required during normal operation.
+
+  From chopping your first sample to arranging, mixing, and finishing
+  an entire song, SamplOS puts a complete standalone production experience
+  at your fingertips.
+
+  Same hardware. More power. Endless creativity.
+
 repo: AldanisVigo/SamplOS-Releases
 website: https://mpcpluginlab.com/samplos
-author: AldanisVigo
+author: VigoBeatz
 status: beta
 source: closed
 price: free
 tags: [sampler, sequencer, looper]
 install: sd-card
-firmware: 1.3.0.12, 1.4.0.8 (launch testing)
+firmware: "1.3.0.12, 1.4.0.8 (launch testing)"
 runs_on: [device]
 audience: [musician]
